@@ -22,6 +22,7 @@ DeepSeek Harness（DSH）的社区资源导航。这里汇总入门教程、相�
 - [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) ★1933 — 在对话里生成、编辑和对比图片，含 500+ 提示词、图库、多模型工作流和 ComfyUI。
 - [oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) ★854 — DeepSeek Harness 故事创作插件，集成网文、短剧漫剧、小说改游戏和视频解说四个工作台。
 - [dsh-univer-office](https://github.com/dream-num/dsh-univer-office) ★766 — 为 DeepSeek Harness 提供表格、文档、幻灯片、画布和关系表，支持关联数据、校验、版本化变更和多 Agent 隔离工作区。
+- [dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) ★269 — DeepSeek Harness 的 OpenPencil 插件，在对话里预览、检查和编辑真实的 .op 设计文档。
 - [dsh-oil-creator](https://github.com/oil-oil/dsh-oil-creator) ★219 — 面向 DeepSeek Harness 的 AI 辅助本地创作者工作台。
 - [dsh-imagegen](https://github.com/dickpy/dsh-imagegen) ★215 — DSH Web 的文生图与图生图插件，走 OpenAI 兼容接口，历史记录可跨设备共享。
 - [dsh-web-studyhub](https://github.com/EricWang1358/dsh-web-studyhub) ★205 — 把自己的资料变成题目和间隔复习的 DSH 学习插件。
@@ -87,7 +88,7 @@ DeepSeek Harness（DSH）的社区资源导航。这里汇总入门教程、相�
 
 ##### 记忆
 - [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) ★1171 — 面向 DeepSeek Harness 的可组合、基于视图的记忆，来源和策略可插拔，开箱提供分层记忆和自我进化技能。
-- [dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) ★927 — 为 DeepSeek Harness 带来跨会话长期记忆和后台自我进化：五轨记忆、技能进化、待办、调度和会话搜索，不改核心。
+- [dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) ★929 — 为 DeepSeek Harness 带来跨会话长期记忆和后台自我进化：五轨记忆、技能进化、待办、调度和会话搜索，不改核心。
 - [dsh-memory](https://github.com/FuRongJun-1999/dsh-memory) ★761 — 白箱 AGI 架构探索：元认知、持续学习、世界模型、自我改进，以及可审计的信任护栏。
 - [dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory) ★412 — DeepSeek Harness 的跨会话记忆插件：七层 SQLite 存储，BM25 检索，并按窗口做梦境整理。
 
