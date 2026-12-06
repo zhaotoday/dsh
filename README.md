@@ -56,16 +56,32 @@ DeepSeek Harness（DSH）的社区资源导航。这里汇总入门教程、相�
 - [dshfind](https://github.com/hikariming/dshfind) ★412 — DSH 原理学习、插件市场与最佳实践。
 - [dsh-skin-market](https://github.com/kingOfSoySauce/dsh-skin-market) ★346 — 浏览、搜索、安装并管理 DSH 皮肤。
 
+##### 记忆
+- [MemOS](https://github.com/MemTensor/MemOS) ★12585 — 面向 LLM 与 AI Agent 的自我进化记忆操作系统：超持久记忆、混合检索和跨任务技能复用，节省 35.24% token，并支持 DeepSeek Harness。
+- [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) ★1171 — 面向 DeepSeek Harness 的可组合、基于视图的记忆，来源和策略可插拔，开箱提供分层记忆和自我进化技能。
+- [dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) ★929 — 为 DeepSeek Harness 带来跨会话长期记忆和后台自我进化：五轨记忆、技能进化、待办、调度和会话搜索，不改核心。
+- [dsh-memory](https://github.com/FuRongJun-1999/dsh-memory) ★761 — 白箱 AGI 架构探索：元认知、持续学习、世界模型、自我改进，以及可审计的信任护栏。
+- [dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory) ★412 — DeepSeek Harness 的跨会话记忆插件：七层 SQLite 存储，BM25 检索，并按窗口做梦境整理。
+- [dsh-memos-bridge](https://github.com/Swd146296/dsh-memos-bridge) ★24 — 经 MCP 把 MemOS 记忆服务接入 DeepSeek Harness Agent：提供持久记忆工具，含启动预检和宿主机端点解析。
+
 ##### 界面与上下文
 - [dsh-context](https://github.com/bowenliang123/dsh-context) ★5613 — DeepSeek Harness 官方推荐的上下文洞察插件，透视上下文组成、演进，以及多 Agent 协作与通信。
 - [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) ★5381 — 开放的侧边栏底座，支持第三方注册新页面，内置文件编辑、终端、侧边对话、Git 和子代理。
 - [dsh-genui](https://github.com/omdsh-dev/dsh-genui) ★1078 — 在助手回复里用 dsh-ui 代码块嵌入布局、图表、绘图、表单、测验、Mermaid 和 3D 场景，并把操作回传给模型。
-- [dsh-at-file](https://github.com/FSMargoo/dsh-at-file) ★577 — 为 DeepSeek Harness 提供 Codex 风格的 @file 引用：在输入框搜索工作区文件，并把路径附加到提示词。
+- [dsh-at-file](https://github.com/FSMargoo/dsh-at-file) ★581 — 为 DeepSeek Harness 提供 Codex 风格的 @file 引用：在输入框搜索工作区文件，并把路径附加到提示词。
 - [dsh-codex-ui](https://github.com/MichengAI/dsh-codex-ui) ★318 — 为 DSH Web 提供 Codex 风格侧栏、工作区会话树、全局搜索和轮次导航。
 - [dsh-skill-mcp-panel](https://github.com/Fishquito7/dsh-skill-mcp-panel) ★292 — DSH Web 界面插件：技能与 MCP 管理工具。
 - [dsh-annotation](https://github.com/omdsh-dev/dsh-annotation) ★174 — DSH Web 选中批注插件：选中文字写批注，回车随消息发送，回复按批注逐条对照。
 - [dsh-raw-html-v2](https://github.com/plolpl789/dsh-raw-html-v2) ★98 — 面向 DeepSeek Harness 的视觉卡片插件：原始 HTML 卡片、流式渲染，支持 KaTeX、Mermaid、SVG 和内置字体。
 - [dsh-message-edit](https://github.com/Moeblack/dsh-message-edit) ★57 — DSH 插件：分支式消息编辑、重掷、重试和版本时间线。
+
+##### 浏览器与视觉
+- [modlens](https://github.com/liustack/modlens) ★5153 — DeepSeek Harness 的视觉插件，也为纯文本编码 Agent 提供视觉桥：粘贴图片即可得到结构化 JSON 证据（OCR、版面、语义）。
+- [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) ★1310 — 为纯文本 DeepSeek Harness Agent 提供免 Key 视觉链路和像素级工具，包括问答、定位、裁剪、取色、OCR、抠图和截图。
+- [dsh-browser](https://github.com/omdsh-dev/dsh-browser) ★1161 — Chrome 侧边栏扩展，让 DeepSeek Harness 直接操控浏览器，无需视觉能力。
+- [dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win) ★966 — DeepSeek Harness 的 Windows 电脑操控插件。
+- [dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) ★953 — 为纯文本模型准备的视觉工具箱：粘贴图片识别、多图问答、长截图 OCR，以及把截图还原成前端界面。
+- [dsh-ego-browser](https://github.com/omdsh-dev/dsh-ego-browser) ★594 — 把面向 AI Agent 的 ego-lite 浏览器接入 DeepSeek Harness，提供语义快照、点击、填表、截图、CDP 和任务隔离，Linux 与 Chrome 开箱即用。
 
 ##### 客户端与运行时
 - [DSHA](https://github.com/DSH-APP/DSHA) ★3778 — 免 ROOT、免 Termux，在手机上跑 DeepSeek Harness，带完整 Ubuntu 环境、实时上屏和 ADB。
@@ -78,19 +94,6 @@ DeepSeek Harness（DSH）的社区资源导航。这里汇总入门教程、相�
 - [dsh-passwords](https://github.com/slywalker2006/dsh-passwords) ★98 — 把 DeepSeek Harness 变成多租户平台的网关，含远程访问、自动 HTTPS、子用户权限与配额、沙箱和审计日志。
 - [dsh-code](https://github.com/UNLINEARITY/dsh-code) ★50 — 把 DeepSeek Harness 的特殊模式、插件、模型和子代理管理带到终端的编码界面。
 - [dsh-server-login](https://github.com/pointer-a/dsh-server-login) ★34 — 面向公网的多租户 DSH 托管：用户注册并经审核后，各自获得隔离的 DeepSeek Harness 环境。
-
-##### 浏览器与视觉
-- [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) ★1310 — 为纯文本 DeepSeek Harness Agent 提供免 Key 视觉链路和像素级工具，包括问答、定位、裁剪、取色、OCR、抠图和截图。
-- [dsh-browser](https://github.com/omdsh-dev/dsh-browser) ★1161 — Chrome 侧边栏扩展，让 DeepSeek Harness 直接操控浏览器，无需视觉能力。
-- [dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win) ★966 — DeepSeek Harness 的 Windows 电脑操控插件。
-- [dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) ★953 — 为纯文本模型准备的视觉工具箱：粘贴图片识别、多图问答、长截图 OCR，以及把截图还原成前端界面。
-- [dsh-ego-browser](https://github.com/omdsh-dev/dsh-ego-browser) ★594 — 把面向 AI Agent 的 ego-lite 浏览器接入 DeepSeek Harness，提供语义快照、点击、填表、截图、CDP 和任务隔离，Linux 与 Chrome 开箱即用。
-
-##### 记忆
-- [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) ★1171 — 面向 DeepSeek Harness 的可组合、基于视图的记忆，来源和策略可插拔，开箱提供分层记忆和自我进化技能。
-- [dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) ★929 — 为 DeepSeek Harness 带来跨会话长期记忆和后台自我进化：五轨记忆、技能进化、待办、调度和会话搜索，不改核心。
-- [dsh-memory](https://github.com/FuRongJun-1999/dsh-memory) ★761 — 白箱 AGI 架构探索：元认知、持续学习、世界模型、自我改进，以及可审计的信任护栏。
-- [dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory) ★412 — DeepSeek Harness 的跨会话记忆插件：七层 SQLite 存储，BM25 检索，并按窗口做梦境整理。
 
 ##### 安全与逆向
 - [dsh-pentest](https://github.com/howmp/dsh-pentest) ★624 — 面向 DeepSeek Harness 的渗透测试模式。
