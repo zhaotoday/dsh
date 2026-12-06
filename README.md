@@ -35,7 +35,9 @@ DeepSeek Harness（DSH）的社区资源导航。这里汇总入门教程、相�
 ##### 搜索、数据与接入
 - [dsh-our-free-model](https://github.com/zouyuxuan122/dsh-our-free-model) ★91062 — 在 DSH 里免登录、免注册、免 API Key 使用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型，免费且不限量。
 - [dsh-im](https://github.com/xmanrui/dsh-im) ★3891 — 把飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord 和 WhatsApp 接入 DeepSeek Harness，支持扫码或机器人凭据。
+- [last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn) ★2339 — 给 AI Agent 的中文互联网研究技能：检索 8 大平台最近 30 天的讨论，追踪跨平台热点，生成附原始来源的报告，并提供每日全网热榜。支持 Claude Code、Codex 和 OpenClaw。
 - [dsh-free-search](https://github.com/DDDMUC/dsh-free-search) ★1810 — 为 DeepSeek Harness 提供免费网页搜索，没有 API Key 也能用。
+- [modsearch](https://github.com/liustack/modsearch) ★1080 — DeepSeek Harness 的免费联网搜索插件，也为不能原生联网的模型提供搜索桥：免注册、免 API Key，查询网页或 X 即可得到结构化 JSON 证据（搜索、抓取、引用）。
 - [dsh-qqbot](https://github.com/tencent-connect/dsh-qqbot) ★636 — 让 QQ Bot 接入 DeepSeek Harness 的官方插件。
 - [dsh-deepseek-web-login](https://github.com/cv-superding/dsh-deepseek-web-login) ★384 — 非官方插件：把 chat.deepseek.com 的网页模型当作模型来源，支持浏览器登录、工作量证明求解、流式输出和基于提示的工具调用。
 - [dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) ★228 — 把 DSH 接到数据库，用对话做数据分析，并给出可执行的业务洞察。
