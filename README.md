@@ -20,6 +20,7 @@ DeepSeek Harness（DSH）的社区资源导航。这里汇总入门教程、相�
 ##### 创作、图像与办公
 - [archify](https://github.com/tt-a1i/archify) ★104278 — 把想法、计划或代码库变成可交互图表或一页答案，覆盖 10 种图、架构诊断、故事视频和 PR 讲解，可供 Claude Code、Codex、Cursor 使用。
 - [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) ★2031 — 在对话里生成、编辑和对比图片，含 500+ 提示词、图库、多模型工作流和 ComfyUI。
+- [dsh-media-desk](https://github.com/woniuniuniu/dsh-media-desk) ★1886 — DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜。
 - [oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) ★875 — DeepSeek Harness 故事创作插件，集成网文、短剧漫剧、小说改游戏和视频解说四个工作台。
 - [dsh-univer-office](https://github.com/dream-num/dsh-univer-office) ★786 — 为 DeepSeek Harness 提供表格、文档、幻灯片、画布和关系表，支持关联数据、校验、版本化变更和多 Agent 隔离工作区。
 - [dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) ★272 — DeepSeek Harness 的 OpenPencil 插件，在对话里预览、检查和编辑真实的 .op 设计文档。
