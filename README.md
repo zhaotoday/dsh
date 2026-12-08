@@ -77,6 +77,8 @@ DeepSeek Harness（DSH）的社区资源导航。这里汇总入门教程、相�
 - [dsh-annotation](https://github.com/omdsh-dev/dsh-annotation) ★174 — DSH Web 选中批注插件：选中文字写批注，回车随消息发送，回复按批注逐条对照。
 - [dsh-raw-html-v2](https://github.com/plolpl789/dsh-raw-html-v2) ★100 — 面向 DeepSeek Harness 的视觉卡片插件：原始 HTML 卡片、流式渲染，支持 KaTeX、Mermaid、SVG 和内置字体。
 - [dsh-message-edit](https://github.com/Moeblack/dsh-message-edit) ★57 — DSH 插件：分支式消息编辑、重掷、重试和版本时间线。
+- [dsh-custom-brand](https://github.com/baisama-cloud/dsh-custom-brand) ★6 — DeepSeek Harness 网页界面的品牌自定义：用本地图片替换鲸鱼标志和 DeepSeek 字标，并编辑 HARNESS 徽章文字。
+- [dsh-brand-studio](https://github.com/qiweiii/dsh-brand-studio) ★6 — 自定义 DeepSeek Harness Web、PWA 和桌面端的应用内品牌。
 
 ##### 浏览器与视觉
 - [modlens](https://github.com/liustack/modlens) ★5154 — DeepSeek Harness 的视觉插件，也为纯文本编码 Agent 提供视觉桥：粘贴图片即可得到结构化 JSON 证据（OCR、版面、语义）。
@@ -93,7 +95,9 @@ DeepSeek Harness（DSH）的社区资源导航。这里汇总入门教程、相�
 - [jingyun-dsh](https://github.com/jingyunstudio/jingyun-dsh) ★938 — 基于 Jingyun Studio 与 DeepSeek Harness 的商业化桌面客户端，覆盖登录、会员、订阅支付、云端资产和多端同步。
 - [DSH-X](https://github.com/yyh-001/DSH-X) ★797 — DeepSeek Harness 启动器，管理启动项、多实例、版本、插件、整合包、MCP 和技能。
 - [dshcode](https://github.com/whitelonng/dshcode) ★703 — DeepSeek Harness 的社区桌面伴侣，面向 macOS 与 Windows 的一键 Electron 应用。
+- [dsh-desktop](https://github.com/vibeinging/dsh-desktop) ★501 — DeepSeek Harness 桌面应用，本地 AI 工作区，覆盖会话、项目、文件、网页研究、插件和 Office 产物。
 - [oh-dsh](https://github.com/hust-open-atom-club/oh-dsh) ★326 — 一套 DSH 运行时，提供桌面、Web 与 TUI 三种开发体验。
+- [dsh-desktop-pro](https://github.com/bruc3van/dsh-desktop-pro) ★111 — DeepSeek Harness 专业版，统一下发模型、插件、Skill 和工具权限，自带管理控制台、模型网关和防篡改审计，个人也能直接用。
 - [dsh-passwords](https://github.com/slywalker2006/dsh-passwords) ★98 — 把 DeepSeek Harness 变成多租户平台的网关，含远程访问、自动 HTTPS、子用户权限与配额、沙箱和审计日志。
 - [dsh-code](https://github.com/UNLINEARITY/dsh-code) ★50 — 把 DeepSeek Harness 的特殊模式、插件、模型和子代理管理带到终端的编码界面。
 - [dsh-server-login](https://github.com/pointer-a/dsh-server-login) ★33 — 面向公网的多租户 DSH 托管：用户注册并经审核后，各自获得隔离的 DeepSeek Harness 环境。
