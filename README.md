@@ -41,6 +41,7 @@ DeepSeek Harness（DSH）的社区资源导航。这里汇总入门教程、相�
 - [modsearch](https://github.com/liustack/modsearch) ★1080 — DeepSeek Harness 的免费联网搜索插件，也为不能原生联网的模型提供搜索桥：免注册、免 API Key，查询网页或 X 即可得到结构化 JSON 证据（搜索、抓取、引用）。
 - [dsh-qqbot](https://github.com/tencent-connect/dsh-qqbot) ★651 — 让 QQ Bot 接入 DeepSeek Harness 的官方插件。
 - [dsh-deepseek-web-login](https://github.com/cv-superding/dsh-deepseek-web-login) ★387 — 非官方插件：把 chat.deepseek.com 的网页模型当作模型来源，支持浏览器登录、工作量证明求解、流式输出和基于提示的工具调用。
+- [dsh-mcp-connector](https://github.com/duhu2000/dsh-mcp-connector) ★165 — 通过 MCP 将企业、金融、法律、专利和科研数据接入 DeepSeek Harness，支持授权管理、工具搜索和连接诊断。
 - [dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) ★160 — 把 DSH 接到数据库，用对话做数据分析，并给出可执行的业务洞察。
 
 ##### Agent 与工作流
